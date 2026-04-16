@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ExploreWorld - Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🌍 ExploreWorld</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-search">
+      <input type="text" id="searchInput" placeholder="Search destinations..." />
+      <button onclick="searchDestinations()">Search</button>
+      <button class="clear-btn" onclick="clearSearch()">Clear</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tag">✈️ Your World Awaits</p>
+      <h1>Discover Your Next <span class="highlight">Adventure</span></h1>
+      <p class="hero-sub">Explore breathtaking beaches, ancient temples, and vibrant countries across the globe. Your dream destination is just a search away.</p>
+      <a href="#search-section" class="cta-btn">Start Exploring →</a>
+    </div>
+    <div class="hero-cards">
+      <div class="float-card c1">🏖️ Bali, Indonesia</div>
+      <div class="float-card c2">🛕 Kyoto, Japan</div>
+      <div class="float-card c3">🗺️ France</div>
+    </div>
+  </section>
+
+  <!-- SEARCH SECTION -->
+  <section class="search-section" id="search-section">
+    <h2>Find Your Dream Destination</h2>
+    <p>Try searching: <strong>beach</strong>, <strong>temple</strong>, or <strong>country</strong></p>
+    <div class="search-bar-big">
+      <input type="text" id="searchInputBig" placeholder="e.g. beach, temple, country..." />
+      <button onclick="searchDestinationsBig()">🔍 Search</button>
+      <button class="clear-btn" onclick="clearSearchBig()">✕ Clear</button>
+    </div>
+    <div id="results" class="results-grid"></div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="featured">
+    <h2>Why ExploreWorld?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <span>🌟</span>
+        <h3>Curated Picks</h3>
+        <p>Hand-selected destinations reviewed by seasoned travelers and local experts.</p>
+      </div>
+      <div class="feature-card">
+        <span>📸</span>
+        <h3>Stunning Visuals</h3>
+        <p>High-quality photos and immersive galleries to inspire your next journey.</p>
+      </div>
+      <div class="feature-card">
+        <span>🗺️</span>
+        <h3>Smart Search</h3>
+        <p>Find beaches, temples, and countries instantly with our intelligent search.</p>
+      </div>
+      <div class="feature-card">
+        <span>💬</span>
+        <h3>Expert Advice</h3>
+        <p>Get in touch with our travel specialists for personalized recommendations.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>🌍 ExploreWorld © 2026 | All Rights Reserved | Gaurav Singh</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </footer>
+
+  <script src="./exploreWorld.js"></script>
+</body>
+</html>

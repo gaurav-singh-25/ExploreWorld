@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — ExploreWorld</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🌍 ExploreWorld</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+    <div class="nav-search">
+      <input type="text" id="searchInput" placeholder="Search destinations..." />
+      <button onclick="searchDestinations()">Search</button>
+      <button class="clear-btn" onclick="clearSearch()">Clear</button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you — reach out anytime!</p>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <!-- INFO SIDE -->
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p>Have a question, suggestion, or just want to chat about travel? Our team is here and happy to help. Reach out through any of the channels below.</p>
+
+        <div class="info-item">
+          <span>📍</span>
+          <div>
+            <h4>Our Office</h4>
+            <p>123 Wanderer's Lane, Suite 5<br/>San Francisco, CA 94102, USA</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span>📧</span>
+          <div>
+            <h4>Email Us</h4>
+            <p>hello@exploreworld.travel<br/>support@exploreworld.travel</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span>📞</span>
+          <div>
+            <h4>Call Us</h4>
+            <p>+1 (415) 555-0192<br/>Mon–Fri, 9am–6pm PST</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span>🌐</span>
+          <div>
+            <h4>Follow Us</h4>
+            <p>@ExploreWorld on Instagram, Twitter & Facebook</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM SIDE -->
+      <div class="contact-form-box">
+        <h2>Send Us a Message</h2>
+        <div id="form-success" class="form-success" style="display:none;">
+          ✅ Thank you! We'll get back to you within 24 hours.
+        </div>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="name" placeholder="Jane Doe" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com" />
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="subject" placeholder="Travel recommendation request" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your dream destination or ask anything..."></textarea>
+        </div>
+        <button class="submit-btn" onclick="submitForm()">✈️ Send Message</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>🌍 ExploreWorld © 2026 | All Rights Reserved | Gaurav Singh</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </footer>
+
+  <script src="./exploreWorld.js"></script>
+  <script>
+    function submitForm() {
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if (!name || !email || !message) {
+        alert('Please fill in your name, email, and message.');
+        return;
+      }
+      document.getElementById('form-success').style.display = 'block';
+      document.getElementById('name').value = '';
+      document.getElementById('email').value = '';
+      document.getElementById('subject').value = '';
+      document.getElementById('message').value = '';
+    }
+  </script>
+</body>
+</html>
